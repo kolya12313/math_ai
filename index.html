@@ -140,40 +140,6 @@
       font-weight: 500;
     }
 
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .api-status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 12.5px;
-      font-weight: 600;
-      border: 1px solid var(--warning-border);
-      background: var(--warning-bg);
-      color: var(--warning);
-      white-space: nowrap;
-      transition: all 0.2s ease;
-    }
-
-    .api-status-badge.connected {
-      border-color: var(--success-border);
-      background: var(--success-bg);
-      color: var(--success);
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: currentColor;
-    }
-
     /* ==================== Кнопки ==================== */
     .btn {
       appearance: none;
@@ -302,27 +268,6 @@
       color: var(--text-secondary);
       font-size: 14.5px;
       max-width: 680px;
-    }
-
-    .model-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-xs);
-      font-size: 12.5px;
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-
-    .model-pill code {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--primary);
-      font-weight: 600;
     }
 
     /* ==================== Сетка рабочей области ==================== */
@@ -917,10 +862,6 @@
       margin-bottom: 3px;
     }
 
-    .alert-actions {
-      margin-top: 10px;
-    }
-
     /* ==================== Контент решения (Markdown + KaTeX) ==================== */
     .solution-meta {
       display: flex;
@@ -1190,193 +1131,6 @@
       border-radius: var(--radius-md);
     }
 
-    /* ==================== Модальное окно настроек API ==================== */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(15, 23, 42, 0.45);
-      backdrop-filter: blur(4px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.2s ease;
-    }
-
-    .modal-backdrop.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .modal {
-      width: 100%;
-      max-width: 490px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: var(--shadow-lg);
-      overflow: hidden;
-      transform: translateY(10px) scale(0.98);
-      transition: transform 0.2s ease;
-    }
-
-    .modal-backdrop.open .modal {
-      transform: translateY(0) scale(1);
-    }
-
-    .modal-header {
-      padding: 18px 22px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .modal-header h3 {
-      margin: 0;
-      font-size: 17px;
-      font-weight: 700;
-      display: flex;
-      align-items: center;
-      gap: 9px;
-    }
-
-    .modal-close {
-      appearance: none;
-      border: none;
-      background: transparent;
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      display: grid;
-      place-items: center;
-      color: var(--text-muted);
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-
-    .modal-close:hover {
-      background: #f1f5f9;
-      color: var(--text-main);
-    }
-
-    .modal-body {
-      padding: 20px 22px;
-    }
-
-    .modal-desc {
-      margin: 0 0 16px;
-      font-size: 13.5px;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    .modal-desc a {
-      color: var(--accent-blue);
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .modal-desc a:hover {
-      text-decoration: underline;
-    }
-
-    .input-group {
-      margin-bottom: 14px;
-    }
-
-    .input-group label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-main);
-      margin-bottom: 6px;
-    }
-
-    .password-wrap {
-      position: relative;
-      display: flex;
-      align-items: center;
-    }
-
-    .text-input {
-      width: 100%;
-      padding: 11px 44px 11px 14px;
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      font-family: var(--font-mono);
-      font-size: 13.5px;
-      color: var(--text-main);
-      transition: border-color 0.16s ease, box-shadow 0.16s ease;
-    }
-
-    .text-input:focus {
-      outline: none;
-      border-color: var(--primary-light);
-      box-shadow: 0 0 0 3px var(--primary-ring);
-    }
-
-    .eye-btn {
-      position: absolute;
-      right: 8px;
-      appearance: none;
-      border: none;
-      background: transparent;
-      width: 32px;
-      height: 32px;
-      border-radius: 7px;
-      display: grid;
-      place-items: center;
-      color: var(--text-muted);
-      cursor: pointer;
-    }
-
-    .eye-btn:hover {
-      background: #f1f5f9;
-      color: var(--text-main);
-    }
-
-    .privacy-note {
-      display: flex;
-      align-items: flex-start;
-      gap: 9px;
-      padding: 11px 13px;
-      background: var(--bg-subtle);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      font-size: 12.5px;
-      color: var(--text-secondary);
-      line-height: 1.5;
-    }
-
-    .privacy-note svg {
-      color: var(--success);
-      flex-shrink: 0;
-      margin-top: 2px;
-    }
-
-    .modal-footer {
-      padding: 14px 22px;
-      border-top: 1px solid var(--border);
-      background: var(--bg-subtle);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .modal-footer-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-left: auto;
-    }
-
     /* ==================== Всплывающие уведомления (Toast) ==================== */
     .toast-container {
       position: fixed;
@@ -1470,10 +1224,6 @@
         padding: 12px 16px;
       }
 
-      .api-status-badge {
-        display: none;
-      }
-
       .container {
         padding: 18px 14px 36px;
       }
@@ -1494,12 +1244,6 @@
         padding: 9px 8px;
       }
     }
-
-    /* Скрытие технических настроек для чистого вида сервиса */
-    .header-actions,
-    .model-pill {
-      display: none !important;
-    }
   </style>
 </head>
 <body>
@@ -1517,20 +1261,6 @@
           <span>Математика • 1 курс (СПО)</span>
         </div>
       </div>
-
-      <div class="header-actions">
-        <div id="apiStatusBadge" class="api-status-badge" title="Статус подключения Google Gemini API">
-          <span class="status-dot"></span>
-          <span id="apiStatusText">API-ключ не задан</span>
-        </div>
-        <button id="openSettingsBtn" type="button" class="btn btn-secondary btn-sm">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"></circle>
-            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-          </svg>
-          <span>Настройки API</span>
-        </button>
-      </div>
     </div>
   </header>
 
@@ -1541,12 +1271,6 @@
         <div class="hero-eyebrow">Курсовой проект · ИИ-ассистент студента</div>
         <h2>Решение задач по математике для 1 курса (СПО)</h2>
         <p>Введите условие текстом или загрузите фото тетради/скриншот. Нейросеть даст чёткий ответ, подробно разберёт каждый шаг по программе 10–11 классов и оформит формулы в стандарте LaTeX.</p>
-      </div>
-      <div class="model-pill" title="Используемая модель Google Gemini">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z"></path>
-        </svg>
-        Модель: <code>gemini-3.5-flash-lite</code>
       </div>
     </section>
 
@@ -1736,9 +1460,6 @@
             <div class="alert-content">
               <div id="errorTitle" class="alert-title">Ошибка</div>
               <div id="errorMessage"></div>
-              <div id="errorActions" class="alert-actions hidden">
-                <button id="errorOpenSettingsBtn" type="button" class="btn btn-secondary btn-sm">Открыть «Настройки API»</button>
-              </div>
             </div>
           </div>
 
@@ -1819,69 +1540,6 @@
     </div>
   </footer>
 
-  <!-- ==================== Модальное окно настроек API ==================== -->
-  <div id="settingsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
-    <div class="modal">
-      <div class="modal-header">
-        <h3 id="settingsModalTitle">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);">
-            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-          </svg>
-          Настройки API
-        </h3>
-        <button id="closeSettingsBtn" type="button" class="modal-close" aria-label="Закрыть окно">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
-        </button>
-      </div>
-
-      <div class="modal-body">
-        <p class="modal-desc">
-          Введите ваш бесплатный ключ Google Gemini API. Получить его можно за минуту в официальном сервисе
-          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.
-        </p>
-
-        <div class="input-group">
-          <label for="apiKeyInput">Google Gemini API Key</label>
-          <div class="password-wrap">
-            <input
-              id="apiKeyInput"
-              type="password"
-              class="text-input"
-              placeholder="AIzaSy..."
-              autocomplete="off"
-              spellcheck="false"
-            >
-            <button id="toggleKeyVisibility" type="button" class="eye-btn" title="Показать / скрыть ключ" aria-label="Показать или скрыть ключ">
-              <svg id="eyeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                <circle cx="12" cy="12" r="3"></circle>
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="privacy-note">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-          </svg>
-          <span>Ключ сохраняется локально только в <code>localStorage</code> вашего браузера и передаётся напрямую в официальный REST API Google (модель <code>gemini-3.5-flash-lite</code>).</span>
-        </div>
-      </div>
-
-      <div class="modal-footer">
-        <button id="deleteKeyBtn" type="button" class="btn btn-danger-soft btn-sm hidden">Удалить ключ</button>
-        <div class="modal-footer-right">
-          <button id="cancelSettingsBtn" type="button" class="btn btn-secondary btn-sm">Отмена</button>
-          <button id="saveKeyBtn" type="button" class="btn btn-primary btn-sm">Сохранить ключ</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Контейнер всплывающих уведомлений -->
   <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
@@ -1890,11 +1548,10 @@
       'use strict';
 
       /* ==================== Константы ==================== */
-      const STORAGE_API_KEY = 'math_ai_gemini_api_key';
+      const SOLVE_API_ENDPOINT = '/api/solve';
       const STORAGE_HISTORY = 'math_ai_solutions_history_v1';
       const MAX_HISTORY_ITEMS = 5;
       const MAX_IMAGE_BYTES = 8 * 1024 * 1024; // 8 МБ
-      const GEMINI_MODEL = 'gemini-3.5-flash-lite';
       const SYSTEM_INSTRUCTION =
         'Ты преподаватель математики в колледже. Реши задачу для студента 1 курса СПО по программе 10–11 классов (алгебра, начала математического анализа, геометрия). ' +
         'Объясняй понятно, пошагово и без лишней сложной вузовской терминологии. ' +
@@ -1933,10 +1590,6 @@
 
       /* ==================== Ссылки на DOM ==================== */
       const el = {
-        apiStatusBadge: document.getElementById('apiStatusBadge'),
-        apiStatusText: document.getElementById('apiStatusText'),
-        openSettingsBtn: document.getElementById('openSettingsBtn'),
-
         tabText: document.getElementById('tabText'),
         tabImage: document.getElementById('tabImage'),
         photoTabBadge: document.getElementById('photoTabBadge'),
@@ -1978,8 +1631,6 @@
         errorBanner: document.getElementById('errorBanner'),
         errorTitle: document.getElementById('errorTitle'),
         errorMessage: document.getElementById('errorMessage'),
-        errorActions: document.getElementById('errorActions'),
-        errorOpenSettingsBtn: document.getElementById('errorOpenSettingsBtn'),
 
         emptyState: document.getElementById('emptyState'),
         loadingState: document.getElementById('loadingState'),
@@ -1994,15 +1645,6 @@
         clearHistoryBtn: document.getElementById('clearHistoryBtn'),
         historyEmpty: document.getElementById('historyEmpty'),
         historyGrid: document.getElementById('historyGrid'),
-
-        settingsModal: document.getElementById('settingsModal'),
-        closeSettingsBtn: document.getElementById('closeSettingsBtn'),
-        cancelSettingsBtn: document.getElementById('cancelSettingsBtn'),
-        apiKeyInput: document.getElementById('apiKeyInput'),
-        toggleKeyVisibility: document.getElementById('toggleKeyVisibility'),
-        eyeIcon: document.getElementById('eyeIcon'),
-        saveKeyBtn: document.getElementById('saveKeyBtn'),
-        deleteKeyBtn: document.getElementById('deleteKeyBtn'),
 
         toastContainer: document.getElementById('toastContainer')
       };
@@ -2033,10 +1675,6 @@
         }
       }
 
-      function getApiKey() {
-        return (safeGetItem(STORAGE_API_KEY) || '').trim();
-      }
-
       /* ==================== Уведомления (Toast) ==================== */
       function showToast(message, type = 'info', duration = 3400) {
         const toast = document.createElement('div');
@@ -2048,74 +1686,6 @@
           toast.classList.add('fade-out');
           window.setTimeout(() => toast.remove(), 220);
         }, duration);
-      }
-
-      /* ==================== Статус и модальное окно API ==================== */
-      function updateApiStatusUI() {
-        const key = getApiKey();
-        if (key) {
-          el.apiStatusBadge.classList.add('connected');
-          el.apiStatusText.textContent = 'API-ключ подключён';
-          el.deleteKeyBtn.classList.remove('hidden');
-        } else {
-          el.apiStatusBadge.classList.remove('connected');
-          el.apiStatusText.textContent = 'API-ключ не задан';
-          el.deleteKeyBtn.classList.add('hidden');
-        }
-      }
-
-      function openSettingsModal() {
-        el.apiKeyInput.value = getApiKey();
-        el.apiKeyInput.type = 'password';
-        updateEyeIcon(false);
-        updateApiStatusUI();
-        el.settingsModal.classList.add('open');
-        window.setTimeout(() => el.apiKeyInput.focus(), 60);
-      }
-
-      function closeSettingsModal() {
-        el.settingsModal.classList.remove('open');
-      }
-
-      function updateEyeIcon(isVisible) {
-        if (isVisible) {
-          el.eyeIcon.innerHTML =
-            '<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>' +
-            '<line x1="1" y1="1" x2="23" y2="23"></line>';
-        } else {
-          el.eyeIcon.innerHTML =
-            '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>' +
-            '<circle cx="12" cy="12" r="3"></circle>';
-        }
-      }
-
-      function saveApiKey() {
-        const key = el.apiKeyInput.value.trim();
-        if (!key) {
-          showToast('Введите API-ключ Google Gemini перед сохранением.', 'warning');
-          el.apiKeyInput.focus();
-          return;
-        }
-        if (key.length < 16) {
-          showToast('Ключ выглядит слишком коротким. Проверьте правильность копирования.', 'warning');
-          return;
-        }
-        if (!safeSetItem(STORAGE_API_KEY, key)) {
-          showToast('Не удалось сохранить ключ в localStorage браузера.', 'error');
-          return;
-        }
-        updateApiStatusUI();
-        hideError();
-        closeSettingsModal();
-        showToast('API-ключ успешно сохранён в браузере.', 'success');
-      }
-
-      function deleteApiKey() {
-        safeRemoveItem(STORAGE_API_KEY);
-        el.apiKeyInput.value = '';
-        updateApiStatusUI();
-        closeSettingsModal();
-        showToast('API-ключ удалён из памяти браузера.', 'info');
       }
 
       /* ==================== Переключение вкладок и тем ==================== */
@@ -2234,10 +1804,9 @@
       }
 
       /* ==================== Отображение ошибок и состояний ==================== */
-      function showError(title, message, offerSettings = false) {
+      function showError(title, message) {
         el.errorTitle.textContent = title;
         el.errorMessage.textContent = message;
-        el.errorActions.classList.toggle('hidden', !offerSettings);
         el.errorBanner.classList.remove('hidden');
       }
 
@@ -2652,20 +2221,9 @@
         return paren !== -1 ? topic.slice(0, paren) : topic;
       }
 
-      /* ==================== Запрос к Google Gemini API ==================== */
+      /* ==================== Запрос к серверному прокси Cloudflare (/api/solve) ==================== */
       async function solveProblem() {
         if (state.isLoading) return;
-
-        const apiKey = getApiKey();
-        if (!apiKey) {
-          showError(
-            'Не указан API-ключ',
-            'Чтобы решать задачи с помощью искусственного интеллекта, добавьте ваш бесплатный ключ Google Gemini (через параметр ?key=... в ссылке или в настройках API).',
-            true
-          );
-          showToast('Сначала укажите Google Gemini API Key.', 'warning');
-          return;
-        }
 
         const mainText = el.problemInput.value.trim();
         const photoNote = el.imagePromptNote.value.trim();
@@ -2681,50 +2239,39 @@
           return;
         }
 
-        const userParts = [];
         let promptHeader = '';
         if (state.selectedTopic) {
           promptHeader += 'Раздел курса: ' + state.selectedTopic + '.\n';
         }
 
+        let userMessage;
         if (state.imageData) {
-          userParts.push({
-            inlineData: {
-              mimeType: state.imageData.mimeType,
-              data: state.imageData.base64
-            }
-          });
           const textForImage = combinedText
             ? promptHeader + 'Дополнительные указания к задаче на изображении:\n' + combinedText
             : promptHeader + 'Внимательно распознай математическую задачу на изображении и реши её полностью.';
-          userParts.push({ text: textForImage });
+          userMessage = {
+            role: 'user',
+            content: [
+              { type: 'text', text: textForImage },
+              {
+                type: 'image_url',
+                image_url: {
+                  url: state.imageData.dataUrl
+                }
+              }
+            ]
+          };
         } else {
-          userParts.push({
-            text: promptHeader + 'Условие задачи:\n' + combinedText
-          });
+          userMessage = {
+            role: 'user',
+            content: promptHeader + 'Условие задачи:\n' + combinedText
+          };
         }
 
-        const requestBody = {
-          systemInstruction: {
-            parts: [{ text: SYSTEM_INSTRUCTION }]
-          },
-          contents: [
-            {
-              role: 'user',
-              parts: userParts
-            }
-          ],
-          generationConfig: {
-            temperature: 0.2,
-            maxOutputTokens: 8192
-          }
-        };
-
-        const endpoint =
-          'https://generativelanguage.googleapis.com/v1beta/models/' +
-          GEMINI_MODEL +
-          ':generateContent?key=' +
-          encodeURIComponent(apiKey);
+        const messages = [
+          { role: 'system', content: SYSTEM_INSTRUCTION },
+          userMessage
+        ];
 
         setLoading(true);
         const startedAt = Date.now();
@@ -2734,12 +2281,12 @@
             throw { userFriendly: true, title: 'Нет подключения к интернету', message: 'Проверьте сетевое соединение и повторите попытку.' };
           }
 
-          const response = await fetch(endpoint, {
+          const response = await fetch(SOLVE_API_ENDPOINT, {
             method: 'POST',
             headers: {
               'Content-Type': 'application/json'
             },
-            body: JSON.stringify(requestBody)
+            body: JSON.stringify({ messages: messages })
           });
 
           let data = null;
@@ -2750,76 +2297,25 @@
           }
 
           if (!response.ok) {
-            const apiMsg = data && data.error && data.error.message ? data.error.message : '';
-            const status = response.status;
-
-            if (status === 400 && /api[\s_]?key|key not valid/i.test(apiMsg)) {
-              throw {
-                userFriendly: true,
-                title: 'Неверный API-ключ',
-                message: 'Google Gemini отклонил ваш ключ. Проверьте, что ключ скопирован полностью без лишних пробелов.',
-                offerSettings: true
-              };
-            }
-            if (status === 401 || status === 403) {
-              throw {
-                userFriendly: true,
-                title: 'Ошибка доступа к API (' + status + ')',
-                message: 'API-ключ недействителен, заблокирован или API Gemini недоступен в вашем регионе / сети.',
-                offerSettings: true
-              };
-            }
-            if (status === 404) {
-              throw {
-                userFriendly: true,
-                title: 'Модель не найдена (404)',
-                message: 'Конечная точка модели ' + GEMINI_MODEL + ' временно недоступна. ' + (apiMsg ? '(' + apiMsg + ')' : '')
-              };
-            }
-            if (status === 429) {
-              throw {
-                userFriendly: true,
-                title: 'Превышен лимит запросов (429)',
-                message: 'Вы исчерпали бесплатную квоту запросов в минуту или за сутки. Подождите 30–60 секунд и попробуйте снова.'
-              };
-            }
-            if (status >= 500) {
-              throw {
-                userFriendly: true,
-                title: 'Сервер Google Gemini временно недоступен (' + status + ')',
-                message: 'Сервис перегружен. Пожалуйста, повторите запрос через несколько секунд.'
-              };
-            }
             throw {
               userFriendly: true,
-              title: 'Ошибка запроса (' + status + ')',
-              message: apiMsg || 'Не удалось получить корректный ответ от сервиса.'
+              title: (data && data.title) ? data.title : 'Ошибка запроса (' + response.status + ')',
+              message: (data && data.error)
+                ? data.error
+                : (response.status === 404
+                    ? 'Серверная функция /api/solve не найдена. Убедитесь, что сайт запущен на Cloudflare Pages с файлом functions/api/solve.js.'
+                    : 'Не удалось получить корректный ответ от сервера.')
             };
           }
 
-          const candidate = data && Array.isArray(data.candidates) ? data.candidates[0] : null;
-          if (!candidate || !candidate.content || !Array.isArray(candidate.content.parts)) {
-            const blockReason = data && data.promptFeedback && data.promptFeedback.blockReason
-              ? ' (причина: ' + data.promptFeedback.blockReason + ')'
-              : '';
-            throw {
-              userFriendly: true,
-              title: 'Пустой ответ от нейросети',
-              message: 'Модель не смогла сформировать решение' + blockReason + '. Попробуйте переформулировать условие или загрузить более чёткое фото.'
-            };
-          }
-
-          const solutionText = candidate.content.parts
-            .filter((part) => part && typeof part.text === 'string' && !part.thought)
-            .map((part) => part.text)
-            .join('\n')
-            .trim();
+          const solutionText = (data && typeof data.solution === 'string') ? data.solution.trim() : '';
+          const usedModel = (data && data.model) ? data.model : 'google/gemini-2.0-flash-exp:free';
 
           if (!solutionText) {
             throw {
               userFriendly: true,
-              title: 'Решение не получено',
-              message: 'Ответ нейросети оказался пустым. Попробуйте повторить запрос.'
+              title: 'Пустой ответ от нейросети',
+              message: 'Модель не смогла сформировать решение. Попробуйте переформулировать условие или загрузить более чёткое фото.'
             };
           }
 
@@ -2835,6 +2331,7 @@
             hasImage: Boolean(state.imageData),
             imageName: state.imageData ? state.imageData.name : '',
             solution: solutionText,
+            model: usedModel,
             createdAt: now.toISOString(),
             createdAtLabel: timeLabel
           };
@@ -2842,7 +2339,11 @@
           addToHistory(entry);
           setLoading(false);
           displaySolution(entry);
-          showToast('Решение готово за ' + elapsedSec + ' с!', 'success', 2500);
+          if (usedModel === 'qwen/qwen-2.5-vl-7b-instruct:free') {
+            showToast('Решение готово за ' + elapsedSec + ' с (резервная модель).', 'success', 2800);
+          } else {
+            showToast('Решение готово за ' + elapsedSec + ' с!', 'success', 2500);
+          }
         } catch (err) {
           setLoading(false);
           if (!state.currentSolutionRaw) {
@@ -2853,14 +2354,14 @@
           }
 
           if (err && err.userFriendly) {
-            showError(err.title, err.message, Boolean(err.offerSettings));
+            showError(err.title, err.message);
             showToast(err.title, 'error');
           } else if (err instanceof TypeError) {
             showError(
-              'Нет связи с сервером Google',
-              'Проверьте подключение к интернету, настройки VPN/прокси или блокировщики рекламы, которые могут мешать запросам к generativelanguage.googleapis.com.'
+              'Нет связи с сервером',
+              'Проверьте подключение к интернету и убедитесь, что сайт открыт через Cloudflare Pages (а не локально как файл file://).'
             );
-            showToast('Ошибка сети при обращении к API.', 'error');
+            showToast('Ошибка сети при обращении к серверу.', 'error');
           } else {
             showError(
               'Непредвиденная ошибка',
@@ -3040,37 +2541,6 @@
 
       /* ==================== Привязка обработчиков событий ==================== */
       function initEvents() {
-        // Модальное окно настроек
-        el.openSettingsBtn.addEventListener('click', openSettingsModal);
-        el.errorOpenSettingsBtn.addEventListener('click', openSettingsModal);
-        el.closeSettingsBtn.addEventListener('click', closeSettingsModal);
-        el.cancelSettingsBtn.addEventListener('click', closeSettingsModal);
-        el.saveKeyBtn.addEventListener('click', saveApiKey);
-        el.deleteKeyBtn.addEventListener('click', deleteApiKey);
-
-        el.settingsModal.addEventListener('click', (e) => {
-          if (e.target === el.settingsModal) closeSettingsModal();
-        });
-
-        el.apiKeyInput.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter') {
-            e.preventDefault();
-            saveApiKey();
-          }
-        });
-
-        el.toggleKeyVisibility.addEventListener('click', () => {
-          const isPassword = el.apiKeyInput.type === 'password';
-          el.apiKeyInput.type = isPassword ? 'text' : 'password';
-          updateEyeIcon(isPassword);
-        });
-
-        document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && el.settingsModal.classList.contains('open')) {
-            closeSettingsModal();
-          }
-        });
-
         // Переключение вкладок ввода
         el.tabText.addEventListener('click', () => switchTab('text'));
         el.tabImage.addEventListener('click', () => switchTab('image'));
@@ -3141,7 +2611,6 @@
 
         // Вставка скриншота из буфера обмена Ctrl+V
         document.addEventListener('paste', (e) => {
-          if (el.settingsModal.classList.contains('open')) return;
           const items = e.clipboardData && e.clipboardData.items;
           if (!items) return;
           for (let i = 0; i < items.length; i++) {
@@ -3177,44 +2646,7 @@
         });
       }
 
-      /* ==================== Чтение API-ключа из URL ==================== */
-      function applyApiKeyFromUrl() {
-        try {
-          const params = new URLSearchParams(window.location.search);
-          if (!params.has('key')) return;
-
-          const urlKey = (params.get('key') || '').trim();
-          let saved = false;
-
-          if (urlKey) {
-            saved = safeSetItem(STORAGE_API_KEY, urlKey);
-          }
-
-          // Удаляем параметр key из адресной строки, чтобы он не отображался
-          params.delete('key');
-          const remainingQuery = params.toString();
-          const cleanUrl =
-            window.location.pathname +
-            (remainingQuery ? '?' + remainingQuery : '') +
-            window.location.hash;
-
-          if (window.history && typeof window.history.replaceState === 'function') {
-            window.history.replaceState(null, '', cleanUrl);
-          }
-
-          if (saved) {
-            showToast('API-ключ автоматически подключён и скрыт из адресной строки.', 'success', 3000);
-          } else if (urlKey) {
-            showToast('Не удалось сохранить API-ключ из URL в localStorage.', 'error');
-          }
-        } catch (e) {
-          // Игнорируем возможные ограничения браузера при работе с URL/history
-        }
-      }
-
       /* ==================== Инициализация ==================== */
-      applyApiKeyFromUrl();
-      updateApiStatusUI();
       loadHistory();
       renderHistory();
       updateCharCount();
