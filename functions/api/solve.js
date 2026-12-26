@@ -1,7 +1,8 @@
 const OPENROUTER_ENDPOINT = 'https://openrouter.ai/api/v1/chat/completions';
 const OPENROUTER_MODELS = [
-  'google/gemini-2.0-flash-exp:free',
-  'qwen/qwen-2.5-vl-7b-instruct:free'
+  'google/gemma-4-31b-it:free',
+  'nvidia/nemotron-3.5-super-vl:free',
+  'openrouter/free'
 ];
 
 function jsonResponse(payload, status = 200) {
