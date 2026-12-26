@@ -2309,7 +2309,7 @@
           }
 
           const solutionText = (data && typeof data.solution === 'string') ? data.solution.trim() : '';
-          const usedModel = (data && data.model) ? data.model : 'google/gemini-2.0-flash-exp:free';
+          const usedModel = (data && data.model) ? data.model : 'openrouter/free';
 
           if (!solutionText) {
             throw {
@@ -2339,11 +2339,7 @@
           addToHistory(entry);
           setLoading(false);
           displaySolution(entry);
-          if (usedModel === 'qwen/qwen-2.5-vl-7b-instruct:free') {
-            showToast('Решение готово за ' + elapsedSec + ' с (резервная модель).', 'success', 2800);
-          } else {
-            showToast('Решение готово за ' + elapsedSec + ' с!', 'success', 2500);
-          }
+          showToast('Решение готово за ' + elapsedSec + ' с!', 'success', 2500);
         } catch (err) {
           setLoading(false);
           if (!state.currentSolutionRaw) {
